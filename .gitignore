@@ -1,0 +1,26 @@
+# 数据与密钥永远不进本仓库
+data/
+raw/
+export/
+flows/
+logs/
+*.db
+*.sqlite
+*.sqlite3
+*.jsonl
+*.csv
+*.html
+*.mitm
+*.pcap
+*.pem
+*.p12
+*.cer
+*.key
+*.apk
+.env
+.env.*
+application-local.yml
+config.local.json
+*secret*
+*token*
+*cookie*
